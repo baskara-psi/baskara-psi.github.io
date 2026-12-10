@@ -1,0 +1,59 @@
+filters:
+  and:
+    - file.hasTag("skala")
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: Nama Skala
+  note.singkatan:
+    displayName: Singkatan
+  note.konstruk:
+    displayName: Konstruk
+  note.jenis:
+    displayName: Jenis
+  note.jumlah_item:
+    displayName: Item
+  note.penulis:
+    displayName: Penulis
+  note.tahun:
+    displayName: Tahun
+  note.skala_asli:
+    displayName: Skala Asli
+  note.populasi:
+    displayName: Populasi
+  note.reliabilitas_alpha:
+    displayName: α
+  note.akses:
+    displayName: Akses
+views:
+  - type: table
+    name: Semua Skala
+    order:
+      - file.name
+      - singkatan
+      - konstruk
+      - jenis
+      - jumlah_item
+      - penulis
+      - tahun
+      - populasi
+      - reliabilitas_alpha
+      - akses
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Per Jenis
+    groupBy:
+      property: jenis
+      direction: ASC
+    order:
+      - file.name
+      - singkatan
+      - skala_asli
+      - penulis
+      - tahun
+      - akses
+    sort:
+      - property: file.name
+        direction: ASC

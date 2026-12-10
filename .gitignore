@@ -1,7 +1,9 @@
-# AI-assistant files
+# Instructions
+AGENTS.md
 CLAUDE.md
 .claude/
 .claudian/
+INSTRUCTIONS.md
 
 # Obsidian per-device state (settings in .obsidian/ are shared)
 .obsidian/workspace*.json

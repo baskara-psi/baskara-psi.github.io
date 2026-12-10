@@ -8,3 +8,27 @@ configuration:
   locale: id-ID
   baseUrl: baskara-psi.github.io
   analytics: null
+  # Palette from the hexlogo: navy #14497F, sun #FFCB05, cream #F6F1DF, deep navy #0A1D29.
+  # Sun yellow fails contrast on light backgrounds (1.4:1), so it is the link color in dark mode only.
+  theme:
+    colors:
+      lightMode:
+        light: "#fbf8ef"
+        lightgray: "#e8e2cf"
+        gray: "#5f6b78"
+        darkgray: "#2c3a47"
+        dark: "#0a1d29"
+        secondary: "#14497f"
+        tertiary: "#8a6400"
+        highlight: rgba(20, 73, 127, 0.10)
+        textHighlight: "#ffcb0566"
+      darkMode:
+        light: "#0a1d29"
+        lightgray: "#1f3445"
+        gray: "#8696a6"
+        darkgray: "#d9d4c4"
+        dark: "#f6f1df"
+        secondary: "#ffcb05"
+        tertiary: "#7fb0e0"
+        highlight: rgba(255, 203, 5, 0.12)
+        textHighlight: "#ffcb0555"
