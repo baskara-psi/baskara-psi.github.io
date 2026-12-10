@@ -1,0 +1,21 @@
+# AI-assistant files
+CLAUDE.md
+.claude/
+.claudian/
+
+# Obsidian per-device state (settings in .obsidian/ are shared)
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# OS / Drive clutter
+.DS_Store
+desktop.ini
+Thumbs.db
+*.tmp
+
+# Quartz build output (in case of a local preview)
+public/
+.quartz/
+.quartz-cache/
+node_modules/

@@ -1,0 +1,9 @@
+---
+title: Baskara
+---
+
+**Baskara: Basis Data Skala Psikologi Indonesia** adalah kumpulan skala psikologi yang disusun, diterjemahkan, atau diadaptasi ke dalam Bahasa Indonesia, agar lebih mudah ditemukan dan digunakan kembali.
+
+Nama *Baskara* berarti matahari: yang membawa hal-hal penting ke dalam terang.
+
+- [[skala/index|Daftar skala]]

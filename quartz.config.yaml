@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jackyzha0/quartz/v5/quartz/plugins/quartz-plugins.schema.json
+# Built by quartz-community/action (see .github/workflows/deploy.yml).
+# Only overrides of Quartz's defaults belong here.
+extends: default
+configuration:
+  pageTitle: Baskara
+  pageTitleSuffix: " | Baskara"
+  locale: id-ID
+  baseUrl: baskara-psi.github.io
+  analytics: null
