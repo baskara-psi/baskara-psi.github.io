@@ -32,3 +32,10 @@ configuration:
         tertiary: "#7fb0e0"
         highlight: rgba(255, 203, 5, 0.12)
         textHighlight: "#ffcb0555"
+plugins:
+  - source: "@quartz-community/footer"
+    options:
+      message: 'Pengelola: <a href="https://rameliaz.github.io/">Rizqy Amelia Zein</a><br>Kontak: <a href="mailto:baskara-psi@proton.me">baskara-psi@proton.me</a>'
+      links:
+        GitHub: https://github.com/baskara-psi/baskara-psi.github.io
+        Discord Community: null # removes Quartz's default link

@@ -5,6 +5,9 @@ CLAUDE.md
 .claudian/
 INSTRUCTIONS.md
 
+# Personal notes
+cheatsheet.md
+
 # Obsidian per-device state (settings in .obsidian/ are shared)
 .obsidian/workspace*.json
 .obsidian/cache
